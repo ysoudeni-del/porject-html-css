@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PORTFOLIO</title>
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://th.bing.com/th/id/OIP.iex0MSRX5gVxqqb29VYI0QHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+    />
+
+    <!-- Google Font: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>WELCOME TO MY PORTFOLIO</h1>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="home">
+      <!-- About Section -->
+      <section id="about">
+        <h2>About</h2>
+        <hr />
+
+        <img
+          src="https://i.pinimg.com/originals/bc/7d/7c/bc7d7c90056de136474dcb467a1eaec4.jpg"
+          alt="Profile Image"
+        />
+
+        <p>Hi, my name is Yassine. I'm a <mark>Software Developer</mark>.</p>
+
+        <a target="_blank" href="https://www.linkedin.com/">LinkedIn Account</a>
+      </section>
+
+      <!-- Work Section -->
+      <section id="work">
+        <h2>Work</h2>
+        <hr />
+
+        <p>Here are some of my projects:</p>
+
+        <ol>
+          <li>Portfolio Website</li>
+          <li>E-commerce Website</li>
+          <li>Movie App</li>
+          <li>To-Do App</li>
+        </ol>
+
+        <table>
+          <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Email</th>
+          </tr>
+
+          <tr>
+            <td>Yassine</td>
+            <td>Soudani</td>
+            <td>yassinsoudani@gmail.com</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- Resume Section -->
+      <section id="resume">
+        <h2>Resume</h2>
+        <hr />
+
+        <h3>Please select your favourite language</h3>
+
+        <input type="radio" id="html" name="fav_language" value="HTML" />
+        <label for="html">HTML</label><br />
+
+        <input type="radio" id="css" name="fav_language" value="CSS" />
+        <label for="css">CSS</label><br />
+
+        <input
+          type="radio"
+          id="javascript"
+          name="fav_language"
+          value="JavaScript"
+        />
+        <label for="javascript">JavaScript</label>
+
+        <h3>Select your cars</h3>
+
+        <input type="checkbox" name="choice1" id="bmw" />
+        <label for="bmw">BMW</label><br />
+
+        <input type="checkbox" name="choice2" id="mercedes" />
+        <label for="mercedes">Mercedes-Benz</label><br />
+
+        <input type="checkbox" name="choice3" id="audi" />
+        <label for="audi">Audi</label><br />
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact</h2>
+        <hr />
+
+        <form>
+  <label for="email">Email:</label><br />
+  <input type="email" id="email" placeholder="admin@gmail.com" />
+
+  <br /><br />
+
+  <label for="pass">Password:</label><br />
+  <input type="password" id="pass" placeholder="password" />
+
+  <br /><br />
+
+  <label for="msg">Message:</label><br />
+  <textarea id="msg" cols="40" rows="5" placeholder="Write your message here..."></textarea>
+
+  <br /><br />
+
+  <button type="submit">Send</button>
+</form>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
